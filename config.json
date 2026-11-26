@@ -1,0 +1,17 @@
+{
+    "display_mode": "new_display",
+    "keyboard_mode": "uhid",
+    "mouse_mode": "sdk",
+    "turn_screen_off": true,
+    "stay_awake": true,
+    "fullscreen": true,
+    "video_bitrate": "16M",
+    "video_codec": "h264",
+    "video_buffer": "0",
+    "max_fps": "60",
+    "audio": true,
+    "virtual_resolution": "1280x720",
+    "virtual_dpi": "200",
+    "show_statusbar": true,
+    "show_overlay": true
+}
